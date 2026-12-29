@@ -1,6 +1,6 @@
 cask "klipboard" do
-  version "0.7.0"
-  sha256 "1730e1ad508e9ded1e4a699776efd1727916396208d93eac22832b0ee266cc46"
+  version "0.7.1"
+  sha256 "8f8e2e669d0778b8c2855c1f1ad272694a397fd14b8bcb99354da6cd5de9abb2"
 
   url "https://github.com/akai-49/Klipboard/releases/download/v#{version}/Klipboard-#{version}.dmg"
   name "Klipboard"
